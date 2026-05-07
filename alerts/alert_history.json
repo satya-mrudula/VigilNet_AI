@@ -1,0 +1,178 @@
+[
+    {
+        "id": "ALT-20260507105751943758",
+        "timestamp": "2026-05-06 10:57:51",
+        "level": "High",
+        "classification": "Bot",
+        "score": 74.1,
+        "message": "[High] Bot detected with score 74.1"
+    },
+    {
+        "id": "ALT-20260507105757288852",
+        "timestamp": "2026-05-06 10:57:57",
+        "level": "Critical",
+        "classification": "DDoS",
+        "score": 86.41,
+        "message": "[Critical] DDoS detected with score 86.41"
+    },
+    {
+        "id": "ALT-20260507105758352903",
+        "timestamp": "2026-05-06 10:57:58",
+        "level": "Critical",
+        "classification": "DDoS",
+        "score": 85.99,
+        "message": "[Critical] DDoS detected with score 85.99"
+    },
+    {
+        "id": "ALT-20260507105815549118",
+        "timestamp": "2026-05-06 10:58:15",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 81.05,
+        "message": "[High] DDoS detected with score 81.05"
+    },
+    {
+        "id": "ALT-20260507105818751782",
+        "timestamp": "2026-05-06 10:58:18",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 80.23,
+        "message": "[High] DDoS detected with score 80.23"
+    },
+    {
+        "id": "ALT-20260507105828419025",
+        "timestamp": "2026-05-06 10:58:28",
+        "level": "Critical",
+        "classification": "DDoS",
+        "score": 89.06,
+        "message": "[Critical] DDoS detected with score 89.06"
+    },
+    {
+        "id": "ALT-20260507105831619420",
+        "timestamp": "2026-05-06 10:58:31",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 84.63,
+        "message": "[High] DDoS detected with score 84.63"
+    },
+    {
+        "id": "ALT-20260507105835913709",
+        "timestamp": "2026-05-06 10:58:35",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 84.98,
+        "message": "[High] DDoS detected with score 84.98"
+    },
+    {
+        "id": "ALT-20260507105840212461",
+        "timestamp": "2026-05-06 10:58:40",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 82.18,
+        "message": "[High] DDoS detected with score 82.18"
+    },
+    {
+        "id": "ALT-20260507105846658475",
+        "timestamp": "2026-05-06 10:58:46",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 81.02,
+        "message": "[High] DDoS detected with score 81.02"
+    },
+    {
+        "id": "ALT-20260507105849879868",
+        "timestamp": "2026-05-06 10:58:49",
+        "level": "High",
+        "classification": "Bot",
+        "score": 68.22,
+        "message": "[High] Bot detected with score 68.22"
+    },
+    {
+        "id": "ALT-20260507105853103175",
+        "timestamp": "2026-05-06 10:58:53",
+        "level": "High",
+        "classification": "Bot",
+        "score": 74.25,
+        "message": "[High] Bot detected with score 74.25"
+    },
+    {
+        "id": "ALT-20260507105857395534",
+        "timestamp": "2026-05-06 10:58:57",
+        "level": "High",
+        "classification": "Brute Force",
+        "score": 64.8,
+        "message": "[High] Brute Force detected with score 64.8"
+    },
+    {
+        "id": "ALT-20260507105902735984",
+        "timestamp": "2026-05-06 10:59:02",
+        "level": "High",
+        "classification": "Brute Force",
+        "score": 61.66,
+        "message": "[High] Brute Force detected with score 61.66"
+    },
+    {
+        "id": "ALT-20260507105907041298",
+        "timestamp": "2026-05-06 10:59:07",
+        "level": "High",
+        "classification": "Brute Force",
+        "score": 62.32,
+        "message": "[High] Brute Force detected with score 62.32"
+    },
+    {
+        "id": "ALT-20260507105917684149",
+        "timestamp": "2026-05-06 10:59:17",
+        "level": "Critical",
+        "classification": "DDoS",
+        "score": 89.12,
+        "message": "[Critical] DDoS detected with score 89.12"
+    },
+    {
+        "id": "ALT-20260507105925210542",
+        "timestamp": "2026-05-06 10:59:25",
+        "level": "Critical",
+        "classification": "Infiltration",
+        "score": 99.05,
+        "message": "[Critical] Infiltration detected with score 99.05"
+    },
+    {
+        "id": "ALT-20260507105929477586",
+        "timestamp": "2026-05-06 10:59:29",
+        "level": "Critical",
+        "classification": "DDoS",
+        "score": 87.89,
+        "message": "[Critical] DDoS detected with score 87.89"
+    },
+    {
+        "id": "ALT-20260507105934831685",
+        "timestamp": "2026-05-06 10:59:34",
+        "level": "High",
+        "classification": "Bot",
+        "score": 69.74,
+        "message": "[High] Bot detected with score 69.74"
+    },
+    {
+        "id": "ALT-20260507105936973678",
+        "timestamp": "2026-05-06 10:59:36",
+        "level": "High",
+        "classification": "DDoS",
+        "score": 82.96,
+        "message": "[High] DDoS detected with score 82.96"
+    },
+    {
+        "id": "ALT-20260507105945566677",
+        "timestamp": "2026-05-06 10:59:45",
+        "level": "High",
+        "classification": "Bot",
+        "score": 73.94,
+        "message": "[High] Bot detected with score 73.94"
+    },
+    {
+        "id": "ALT-20260507105946628585",
+        "timestamp": "2026-05-06 10:59:46",
+        "level": "High",
+        "classification": "Bot",
+        "score": 71.18,
+        "message": "[High] Bot detected with score 71.18"
+    }
+]

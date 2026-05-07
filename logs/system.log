@@ -1,0 +1,31 @@
+2026-05-07 10:44:02,309 - VigilNet - [INFO] - Starting model training pipeline...
+2026-05-07 10:44:02,309 - VigilNet - [INFO] - Generating training data...
+2026-05-07 10:44:02,421 - VigilNet - [INFO] - Loaded dataset with 10000 samples.
+2026-05-07 10:44:02,428 - VigilNet - [INFO] - Training Random Forest classifier...
+2026-05-07 10:44:02,627 - VigilNet - [INFO] - Random Forest Training Accuracy: 1.0000
+2026-05-07 10:44:02,642 - VigilNet - [INFO] - Random Forest model saved to models/random_forest.joblib
+2026-05-07 10:44:02,642 - VigilNet - [INFO] - Training Isolation Forest for anomaly detection...
+2026-05-07 10:44:02,750 - VigilNet - [INFO] - Isolation Forest model saved to models/isolation_forest.joblib
+2026-05-07 10:44:02,750 - VigilNet - [INFO] - Model training pipeline completed successfully.
+2026-05-07 10:57:51,943 - VigilNet - [WARNING] - ALERT GENERATED: [High] Bot detected with score 74.1
+2026-05-07 10:57:57,288 - VigilNet - [WARNING] - ALERT GENERATED: [Critical] DDoS detected with score 86.41
+2026-05-07 10:57:58,352 - VigilNet - [WARNING] - ALERT GENERATED: [Critical] DDoS detected with score 85.99
+2026-05-07 10:58:15,549 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 81.05
+2026-05-07 10:58:18,751 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 80.23
+2026-05-07 10:58:28,419 - VigilNet - [WARNING] - ALERT GENERATED: [Critical] DDoS detected with score 89.06
+2026-05-07 10:58:31,619 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 84.63
+2026-05-07 10:58:35,913 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 84.98
+2026-05-07 10:58:40,212 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 82.18
+2026-05-07 10:58:46,658 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 81.02
+2026-05-07 10:58:49,879 - VigilNet - [WARNING] - ALERT GENERATED: [High] Bot detected with score 68.22
+2026-05-07 10:58:53,103 - VigilNet - [WARNING] - ALERT GENERATED: [High] Bot detected with score 74.25
+2026-05-07 10:58:57,395 - VigilNet - [WARNING] - ALERT GENERATED: [High] Brute Force detected with score 64.8
+2026-05-07 10:59:02,736 - VigilNet - [WARNING] - ALERT GENERATED: [High] Brute Force detected with score 61.66
+2026-05-07 10:59:07,041 - VigilNet - [WARNING] - ALERT GENERATED: [High] Brute Force detected with score 62.32
+2026-05-07 10:59:17,684 - VigilNet - [WARNING] - ALERT GENERATED: [Critical] DDoS detected with score 89.12
+2026-05-07 10:59:25,210 - VigilNet - [WARNING] - ALERT GENERATED: [Critical] Infiltration detected with score 99.05
+2026-05-07 10:59:29,477 - VigilNet - [WARNING] - ALERT GENERATED: [Critical] DDoS detected with score 87.89
+2026-05-07 10:59:34,831 - VigilNet - [WARNING] - ALERT GENERATED: [High] Bot detected with score 69.74
+2026-05-07 10:59:36,973 - VigilNet - [WARNING] - ALERT GENERATED: [High] DDoS detected with score 82.96
+2026-05-07 10:59:45,566 - VigilNet - [WARNING] - ALERT GENERATED: [High] Bot detected with score 73.94
+2026-05-07 10:59:46,628 - VigilNet - [WARNING] - ALERT GENERATED: [High] Bot detected with score 71.18

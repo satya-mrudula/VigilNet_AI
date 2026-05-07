@@ -1,0 +1,88 @@
+/* Dark military/cybersecurity theme for Streamlit */
+
+:root {
+    --bg-color: #0d1117;
+    --panel-bg: #161b22;
+    --text-color: #c9d1d9;
+    --accent-green: #3fb950;
+    --accent-red: #f85149;
+    --accent-yellow: #d29922;
+    --border-color: #30363d;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.stApp {
+    background-color: var(--bg-color);
+}
+
+/* Metric Cards */
+div[data-testid="stMetricValue"] {
+    color: var(--accent-green);
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--text-color);
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: var(--text-color);
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 5px;
+}
+
+h1 {
+    color: var(--accent-green);
+    text-shadow: 0 0 5px rgba(63, 185, 80, 0.5);
+}
+
+/* Custom Alert Boxes */
+.alert-box {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    border: 1px solid;
+}
+
+.alert-critical {
+    background-color: rgba(248, 81, 73, 0.1);
+    border-color: var(--accent-red);
+    color: var(--accent-red);
+}
+
+.alert-high {
+    background-color: rgba(210, 153, 34, 0.1);
+    border-color: var(--accent-yellow);
+    color: var(--accent-yellow);
+}
+
+.alert-medium {
+    background-color: rgba(47, 129, 247, 0.1);
+    border-color: #2f81f7;
+    color: #2f81f7;
+}
+
+.alert-low {
+    background-color: rgba(63, 185, 80, 0.1);
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+}
+
+/* Dataframe styling */
+.dataframe {
+    background-color: var(--panel-bg);
+    color: var(--text-color);
+}
